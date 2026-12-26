@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>Pulse</title>
+<meta name="robots" content="noindex,nofollow"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Pulse"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="theme-color" content="#f8f2e6"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<main id="app">
+<canvas id="stage" aria-hidden="true"></canvas>
+<div id="pages">
+<section id="today" aria-label="Today"><h1 class="huge" data-fit id="mood">Hello</h1><p class="say" id="moodline"></p>
+  <button class="stat s1" id="s1" data-to2="3"></button><button class="stat s2" id="s2"></button><button class="stat s3" id="s3" data-to2="1"></button><button class="stat s4" id="s4" data-to2="2"></button>
+  <button id="peek" aria-label="Look inside yourself" aria-pressed="false"></button><button id="bubble" hidden></button><button class="slip" id="plan">Say it or snap it</button></section>
+<section id="food" aria-label="Food"><h1 class="huge"><span id="prot">0</span>g</h1><p class="say" id="protline"></p><p class="sub"><span id="kcal">0</span> <span id="kl"></span></p><p class="sub" id="drunk"></p>
+  <ul id="meals" role="button" tabindex="0"></ul><button class="slip" id="tonight"><img src="p/fd-d0.webp" alt=""><span><b></b><span id="tn"></span></span></button><button class="disc" id="add" aria-label="Add food or drink"></button></section>
+<section id="move" aria-label="Move"><h1 class="huge" data-fit id="steps">Ready</h1><p class="say" id="stepline"></p>
+  <ul class="low" id="moves"></ul><button class="slip" id="sprint">Add exercise</button></section>
+<section id="rest" aria-label="Rest"><h1 class="huge" data-fit id="slept"></h1><p class="say" id="sleptline"></p><p class="sub" id="stage-say"></p>
+  <p class="tip" id="tip"></p><button class="slip" id="addsleep">Add last night</button></section>
+<section id="coach" aria-label="Coach"><button id="know" class="txt">What I know</button><div class="words" aria-live="polite"><h1 id="cq"></h1><p id="ct"></p><p id="cnew"></p><div id="ca"></div></div></section>
+<section id="week" aria-label="Your week"><h1 class="huge" data-fit id="wktitle"></h1><p class="say" id="wk"></p><div id="days"></div></section>
+</div>
+<nav id="nav" aria-label="Pages"></nav>
+<button id="look" aria-label="Your targets and the scene"></button>
+<button id="flag" hidden></button>
+<div id="shelf" class="sheet" role="dialog" aria-label="Add food or drink" hidden><div class="top"><h2>Tap what you had</h2><button class="txt" id="say1">Say it or snap it</button></div><div id="tabs"></div><div id="foods"></div><div class="foot"><div id="sizes" class="row" role="group" aria-label="Portion size"></div><button class="txt" id="undo">Undo</button></div><div class="foot"><button class="txt" id="same">Same as yesterday</button><button class="go" id="done">Done</button></div></div>
+<div id="tune" class="sheet" role="dialog" aria-label="Your targets and the scene" hidden></div>
+<div id="rows" class="sheet" role="dialog" aria-label="Your entries" hidden></div>
+<div id="tell" class="sheet drop" role="dialog" aria-labelledby="tt" hidden><h2 id="tt"></h2><textarea id="tx" rows="3" maxlength="1500" enterkeyhint="done" aria-labelledby="tt"></textarea><div id="shots" hidden></div><p class="note" id="th" aria-live="polite"></p><input type="file" id="file" accept="image/*" multiple hidden aria-label="Photo of food or a label"><div class="foot"><button class="txt" id="tclose">Close</button><button class="txt" id="snap">Photo</button><button class="txt" id="tnote" hidden>Keep as a note</button><button class="go" id="tgo">Add</button></div></div>
+<p id="wait">Cutting the paper</p>
+</main><script src="pocket.js"></script><script src="paper.js"></script><script src="diary.js"></script><script src="mind.js"></script><script src="pulse.js"></script></body></html>
